@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output (auto-generated on deploy via npm run build)
+dist/
+
+# Local runtime user accounts, password hashes & active sessions (NEVER commit!)
+data/
+
+# Environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
